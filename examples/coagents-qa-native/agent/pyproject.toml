@@ -30,13 +30,13 @@ langchain-anthropic = "0.2.3"
 langchain-google-genai = "2.1.6"
 langchain = "0.3.26"
 openai = "^1.52.1"
-langchain-community = "^0.3.1"
+langchain-community = "^0.3.27"
 copilotkit = "0.1.52"
 crewai = "0.118.0"
 langgraph = ">=0.2.50"
 uvicorn = "^0.31.0"
 python-dotenv = "^1.0.1"
-langchain-core = "^0.3.66"
+langchain-core = "^0.3.80"
 langgraph-cli = {extras = ["inmem"], version = ">=0.3.3"}
 
 [tool.poetry.scripts]
